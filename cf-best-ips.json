@@ -1,11 +1,11 @@
 {
   "version": "1.1",
-  "update_time": "2026-11-25 09:01:55",
-  "total_tested": 462,
+  "update_time": "2026-12-02 09:01:56",
+  "total_tested": 448,
   "top_10": [
     {
-      "ip": "162.159.32.128",
-      "latency_ms": 59.0,
+      "ip": "162.159.57.112",
+      "latency_ms": 53.2,
       "speed_mb": null,
       "geo": {
         "country": "Canada",
@@ -15,8 +15,8 @@
       }
     },
     {
-      "ip": "162.159.15.200",
-      "latency_ms": 61.8,
+      "ip": "162.159.60.221",
+      "latency_ms": 53.4,
       "speed_mb": null,
       "geo": {
         "country": "Canada",
@@ -26,8 +26,8 @@
       }
     },
     {
-      "ip": "162.159.19.189",
-      "latency_ms": 62.5,
+      "ip": "173.245.59.158",
+      "latency_ms": 60.1,
       "speed_mb": null,
       "geo": {
         "country": "Canada",
@@ -37,9 +37,53 @@
       }
     },
     {
-      "ip": "198.41.223.182",
+      "ip": "173.245.58.37",
+      "latency_ms": 60.3,
+      "speed_mb": null,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
+    },
+    {
+      "ip": "108.162.196.178",
+      "latency_ms": 61.6,
+      "speed_mb": null,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
+    },
+    {
+      "ip": "108.162.196.134",
+      "latency_ms": 61.9,
+      "speed_mb": 0.5,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
+    },
+    {
+      "ip": "104.18.41.63",
+      "latency_ms": 62.6,
+      "speed_mb": 0.2,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
+    },
+    {
+      "ip": "162.159.21.79",
       "latency_ms": 63.4,
-      "speed_mb": null,
+      "speed_mb": 0.1,
       "geo": {
         "country": "Canada",
         "country_code": "CA",
@@ -48,64 +92,20 @@
       }
     },
     {
-      "ip": "198.41.223.151",
-      "latency_ms": 63.8,
-      "speed_mb": null,
+      "ip": "108.162.198.236",
+      "latency_ms": 67.0,
+      "speed_mb": 0.2,
       "geo": {
-        "country": "Canada",
-        "country_code": "CA",
-        "region": "Ontario",
-        "city": "Toronto"
+        "country": "United States",
+        "country_code": "US",
+        "region": "Virginia",
+        "city": "Ashburn"
       }
     },
     {
-      "ip": "108.162.193.119",
-      "latency_ms": 64.3,
-      "speed_mb": null,
-      "geo": {
-        "country": "Canada",
-        "country_code": "CA",
-        "region": "Ontario",
-        "city": "Toronto"
-      }
-    },
-    {
-      "ip": "162.159.8.117",
-      "latency_ms": 64.4,
-      "speed_mb": null,
-      "geo": {
-        "country": "Canada",
-        "country_code": "CA",
-        "region": "Ontario",
-        "city": "Toronto"
-      }
-    },
-    {
-      "ip": "108.162.195.192",
-      "latency_ms": 65.1,
-      "speed_mb": null,
-      "geo": {
-        "country": "Canada",
-        "country_code": "CA",
-        "region": "Ontario",
-        "city": "Toronto"
-      }
-    },
-    {
-      "ip": "162.159.4.248",
-      "latency_ms": 65.2,
-      "speed_mb": null,
-      "geo": {
-        "country": "Canada",
-        "country_code": "CA",
-        "region": "Ontario",
-        "city": "Toronto"
-      }
-    },
-    {
-      "ip": "108.162.192.138",
-      "latency_ms": 65.3,
-      "speed_mb": null,
+      "ip": "173.245.59.114",
+      "latency_ms": 67.5,
+      "speed_mb": 0.6,
       "geo": {
         "country": "Canada",
         "country_code": "CA",
