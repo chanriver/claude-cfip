@@ -1,67 +1,117 @@
 {
   "version": "1.1",
-  "update_time": "2026-12-16 09:01:56",
-  "total_tested": 456,
+  "update_time": "2026-12-23 09:01:57",
+  "total_tested": 471,
   "top_10": [
     {
-      "ip": "172.64.147.204",
+      "ip": "108.162.193.19",
       "latency_ms": 57.0,
-      "speed_mb": 0.3,
-      "geo": null
-    },
-    {
-      "ip": "173.245.59.108",
-      "latency_ms": 57.7,
-      "speed_mb": 0.6,
-      "geo": null
-    },
-    {
-      "ip": "108.162.196.41",
-      "latency_ms": 58.7,
-      "speed_mb": 0.3,
-      "geo": null
-    },
-    {
-      "ip": "198.41.211.80",
-      "latency_ms": 60.6,
       "speed_mb": null,
-      "geo": null
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
     },
     {
-      "ip": "108.162.195.203",
-      "latency_ms": 64.4,
-      "speed_mb": 0.3,
-      "geo": null
+      "ip": "162.159.18.67",
+      "latency_ms": 58.9,
+      "speed_mb": null,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
     },
     {
-      "ip": "198.41.211.210",
-      "latency_ms": 64.6,
-      "speed_mb": 0.7,
-      "geo": null
+      "ip": "108.162.198.129",
+      "latency_ms": 60.1,
+      "speed_mb": null,
+      "geo": {
+        "country": "United States",
+        "country_code": "US",
+        "region": "Virginia",
+        "city": "Ashburn"
+      }
     },
     {
-      "ip": "173.245.58.18",
-      "latency_ms": 65.0,
-      "speed_mb": 0.7,
-      "geo": null
+      "ip": "162.159.33.119",
+      "latency_ms": 63.3,
+      "speed_mb": null,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
     },
     {
-      "ip": "198.41.222.17",
-      "latency_ms": 66.6,
-      "speed_mb": 0.4,
-      "geo": null
+      "ip": "162.159.60.69",
+      "latency_ms": 66.0,
+      "speed_mb": null,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
     },
     {
-      "ip": "172.64.46.74",
-      "latency_ms": 66.9,
-      "speed_mb": 0.4,
-      "geo": null
+      "ip": "172.64.156.67",
+      "latency_ms": 71.2,
+      "speed_mb": null,
+      "geo": {
+        "country": "United States",
+        "country_code": "US",
+        "region": "New Jersey",
+        "city": "Newark"
+      }
     },
     {
-      "ip": "173.245.58.105",
-      "latency_ms": 67.4,
-      "speed_mb": 0.2,
-      "geo": null
+      "ip": "172.64.157.76",
+      "latency_ms": 71.6,
+      "speed_mb": null,
+      "geo": {
+        "country": "United States",
+        "country_code": "US",
+        "region": "New Jersey",
+        "city": "Newark"
+      }
+    },
+    {
+      "ip": "108.162.198.75",
+      "latency_ms": 72.1,
+      "speed_mb": null,
+      "geo": {
+        "country": "United States",
+        "country_code": "US",
+        "region": "Virginia",
+        "city": "Ashburn"
+      }
+    },
+    {
+      "ip": "108.162.193.145",
+      "latency_ms": 72.4,
+      "speed_mb": null,
+      "geo": {
+        "country": "Canada",
+        "country_code": "CA",
+        "region": "Ontario",
+        "city": "Toronto"
+      }
+    },
+    {
+      "ip": "108.162.198.82",
+      "latency_ms": 73.0,
+      "speed_mb": null,
+      "geo": {
+        "country": "United States",
+        "country_code": "US",
+        "region": "Virginia",
+        "city": "Ashburn"
+      }
     }
   ]
 }
